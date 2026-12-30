@@ -1,3 +1,5 @@
+> **Fork note:** This is a fork of [swisskyrepo/PayloadsAllTheThings](https://github.com/swisskyrepo/PayloadsAllTheThings), kept by Victor (victor-7-ops) as a reference library of web application security payloads and pentest methodology.
+
 # Payloads All The Things [![Tweet](https://img.shields.io/twitter/url/http/shields.io.svg?style=social)](https://twitter.com/intent/tweet?text=Payloads%20All%20The%20Things,%20a%20list%20of%20useful%20payloads%20and%20bypasses%20for%20Web%20Application%20Security%20-%20by%20@pentest_swissky&url=https://github.com/swisskyrepo/PayloadsAllTheThings/)
 
 A list of useful payloads and bypasses for Web Application Security.
